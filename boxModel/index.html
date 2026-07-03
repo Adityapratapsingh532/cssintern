@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+
+/* POSITION */
+
+/* nav items */
+nav a{
+    display:inline-block;   /* now padding & margins work */
+    padding:10px 15px;
+}
+
+/* A banner pinned to the top while scrolling */
+.top-bar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:navy;
+    color:white;
+    z-index:100;
+}
+
+/* A badge nudged onto the corner of a card */
+.card{
+    position:relative;   /* the anchor */
+}
+
+.badge{
+    position:absolute;
+    top:10px;
+    right:10px;
+    background:crimson;
+    color:white;
+    padding:4px 8px;
+    border-radius:4px;
+}
+
+
+/* DISPLAY */
+
+.menu{
+    display:flex;
+    justify-content:space-between; /* spread links across the bar */
+    align-items:center;            /* vertically centre them */
+    gap:20px;
+    padding:15px;
+    background:#222;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Three equal columns that wrap on small screens */
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.cards .card{
+    flex:1;    /* each takes an equal share */
+    min-width:200px;
+    padding:20px;
+    background:#f4f4f4;
+    border:1px solid #ddd;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    Fixed Top Bar
+</div>
+
+<br><br><br>
+
+<nav class="menu">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="cards">
+
+    <div class="card">
+        <span class="badge">New</span>
+        <h3>Card 1</h3>
+        <p>Content goes here.</p>
+    </div>
+
+    <div class="card">
+        <span class="badge">Hot</span>
+        <h3>Card 2</h3>
+        <p>Content goes here.</p>
+    </div>
+
+    <div class="card">
+        <span class="badge">Sale</span>
+        <h3>Card 3</h3>
+        <p>Content goes here.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
